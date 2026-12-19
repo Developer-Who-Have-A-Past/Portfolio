@@ -7,199 +7,205 @@
 <meta name="description" content="Portfolio of Ashish Kumar, Frontend and Full-Stack Web Developer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link href="style.css" rel="stylesheet">
+<script>
+  /* Apply the saved theme before first paint (no flash). "js" enables the scroll-reveal styles. */
+  document.documentElement.classList.add('js');
+  try{ var t = localStorage.getItem('theme'); if(t) document.documentElement.setAttribute('data-theme', t); }catch(e){}
+</script>
 </head>
 <body>
-
 <header class="top">
   <div class="navrow">
-    <a class="logo" href="#top">Ashish Kumar</a>
-    <nav class="navlinks">
-      <a href="#stack">Stack</a>
-      <a href="#experience">Education</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-    </nav>
-    <button class="theme-btn" id="themeToggle" aria-label="Switch theme" title="Switch theme">◐</button>
+    <a class="logo" href="index.html#top"><em>//</em> Ashish()</a>
+    <span class="visitors" id="visitors" hidden></span>
+    <nav class="navlinks" id="navlinks"><a href="#experience">Education</a><a href="#highlights">Highlights</a><a href="#projects">Projects</a><a href="#stack">Techstack</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="nav-actions">
+      <a class="icon-btn" data-link="linkedin" data-hide aria-label="LinkedIn">in</a>
+      <a class="icon-btn" data-link="github" data-hide aria-label="GitHub">gh</a>
+      <button class="icon-btn" id="soundToggle" type="button" aria-pressed="false" aria-label="Toggle ambient sound">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16 9q2 3 0 6M19 7q3.500 5 0 10"/></svg>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch theme" title="Switch theme">◐</button>
+      <a class="resume-btn" href="resume.html">Resume ↗</a>
+      <button class="icon-btn" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+    </div>
   </div>
 </header>
-
 <main class="wrap">
 
   <section class="hero" id="top">
-    <h1>Hi, I'm Ashish —</h1>
-    <p class="lede">
-      I build responsive web apps and full-stack projects using ReactJS, Next.js, Java, and MySQL,
-      with a focus on clean code and usability. Currently pursuing my MCA, and enthusiastic about
-      building AI-powered applications that solve real problems.
-    </p>
-    <div class="stackline">
-      <span class="pill"><i></i>ReactJS</span>
-      <span class="pill"><i></i>Next.js</span>
-      <span class="pill"><i></i>JavaScript</span>
-      <span class="pill"><i></i>Java</span>
-      <span class="pill"><i></i>HTML5</span>
-      <span class="pill"><i></i>CSS3</span>
-      <span class="pill"><i></i>MySQL</span>
-      <span class="pill"><i></i>MongoDB</span>
-    </div>
-    <div class="hero-cta">
+    <div class="status"><i class="ok"></i>MCA student · IILM University</div>
+    <div class="status hot"><i></i>Open to frontend, full-stack &amp; software developer roles</div>
+    <h1>Ashish<br>Kumar</h1>
+    <p class="role">Frontend Developer</p>
+    <p class="role dim">&amp; Full-Stack Developer</p>
+    <div class="hero-foot">
+      <div>
+        <p class="lede">I build responsive web apps and full-stack projects using ReactJS, Next.js, Java, and MySQL, with a focus on clean code and usability.</p>
+        <a class="mail" href="mailto:Akmonuk@gmail.com">↳ Akmonuk@gmail.com</a>
+      </div>
       <a class="btn btn-solid" href="#projects">View Projects</a>
-      <a class="btn btn-ghost" href="#contact">Get in Touch</a>
-    </div>
-    <div class="hero-contact">
-      <a href="mailto:Akmonuk@gmail.com">Akmonuk@gmail.com</a>
-      <a href="tel:+919717153238">+91 97171 53238</a>
-    </div>
-  </section>
-
-  <section id="stack">
-    <div class="eyebrow">Stack</div>
-    <h2 class="h">Tools &amp; technologies</h2>
-    <div class="h-sub">What I reach for day to day</div>
-    <div class="grid-stack">
-      <div class="stack-item"><div class="mark">Jv</div><span>Java</span><small>Language</small></div>
-      <div class="stack-item"><div class="mark">Js</div><span>JavaScript</span><small>Language</small></div>
-      <div class="stack-item"><div class="mark">C</div><span>C</span><small>Language</small></div>
-      <div class="stack-item"><div class="mark">C+</div><span>C++</span><small>Language</small></div>
-      <div class="stack-item"><div class="mark">Rx</div><span>ReactJS</span><small>Frontend</small></div>
-      <div class="stack-item"><div class="mark">Nx</div><span>Next.js</span><small>Frontend</small></div>
-      <div class="stack-item"><div class="mark">H5</div><span>HTML5</span><small>Frontend</small></div>
-      <div class="stack-item"><div class="mark">C3</div><span>CSS3</span><small>Frontend</small></div>
-      <div class="stack-item"><div class="mark">Ap</div><span>REST APIs</span><small>Backend</small></div>
-      <div class="stack-item"><div class="mark">My</div><span>MySQL</span><small>Database</small></div>
-      <div class="stack-item"><div class="mark">Mo</div><span>MongoDB</span><small>Database</small></div>
-      <div class="stack-item"><div class="mark">Gt</div><span>Git</span><small>Tooling</small></div>
-      <div class="stack-item"><div class="mark">Gh</div><span>GitHub</span><small>Tooling</small></div>
-      <div class="stack-item"><div class="mark">Vs</div><span>VS Code</span><small>Tooling</small></div>
     </div>
   </section>
 
   <section id="experience">
-    <div class="eyebrow">Education</div>
-    <h2 class="h">Academic background</h2>
-    <div class="h-sub">Degrees and coursework</div>
-
-    <div class="xp-row">
-      <div class="xp-org">Master of Computer Applications (MCA)</div>
+    <div class="eyebrow">02 — Education</div>
+    <article class="card xp-card reveal">
+      <div class="mark">MCA</div>
+      <div>
+        <h3>Master of Computer Applications</h3>
+        <div class="xp-role">IILM University</div>
+        <div class="chips"><span class="chip hot">CGPA 7.3 / 10</span></div>
+        <a class="mini hot" href="resume.html">Full details in resume ↗</a>
+      </div>
       <div class="xp-when">2025 — 2027</div>
-      <div class="xp-role">IILM University</div>
-      <span class="xp-score">CGPA 7.3 / 10</span>
-    </div>
-    <div class="xp-row">
-      <div class="xp-org">Bachelor of Computer Applications (BCA)</div>
+    </article>
+    <article class="card xp-card reveal">
+      <div class="mark">BCA</div>
+      <div>
+        <h3>Bachelor of Computer Applications</h3>
+        <div class="xp-role">Indira Gandhi National Open University (IGNOU)</div>
+        <div class="chips"><span class="chip hot">CGPA 6.6 / 10</span></div>
+        <a class="mini hot" href="resume.html">Full details in resume ↗</a>
+      </div>
       <div class="xp-when">2025</div>
-      <div class="xp-role">Indira Gandhi National Open University (IGNOU)</div>
-      <span class="xp-score">CGPA 6.6 / 10</span>
+    </article>
+  </section>
+
+  <section id="highlights">
+    <div class="eyebrow">03 — Highlights</div>
+    <div class="hl-grid">
+      <article class="hl reveal" data-mark="MCA">
+        <span class="badge">PG · 2025–27</span>
+        <strong class="hl-value">7.3</strong>
+        <h3>MCA CGPA</h3>
+        <div class="hl-sub">IILM University</div>
+        <p>Out of 10</p>
+      </article>
+      <article class="hl reveal" data-mark="BCA">
+        <span class="badge">UG · 2025</span>
+        <strong class="hl-value">6.6</strong>
+        <h3>BCA CGPA</h3>
+        <div class="hl-sub">IGNOU</div>
+        <p>Out of 10</p>
+      </article>
+      <article class="hl reveal" data-mark="AI">
+        <span class="badge">Builds</span>
+        <strong class="hl-value">2</strong>
+        <h3>Featured projects</h3>
+        <div class="hl-sub">Full-stack · ML</div>
+        <p>Interior design and music emotion</p>
+      </article>
+      <article class="hl reveal" data-mark="&lt;/&gt;">
+        <span class="badge">Toolbox</span>
+        <strong class="hl-value">14</strong>
+        <h3>Tools &amp; technologies</h3>
+        <div class="hl-sub">Daily stack</div>
+        <p>Languages, web, databases, tooling</p>
+      </article>
     </div>
+    <div class="bubble" id="bubble" aria-hidden="true"></div>
   </section>
 
   <section id="projects">
-    <div class="eyebrow">Projects</div>
-    <h2 class="h">Selected work</h2>
-    <div class="h-sub">Full-stack and AI-driven builds</div>
-
-    <div class="proj">
-      <div class="proj-top">
-        <h3>AI-Powered Interior Designing System</h3>
-        <div class="proj-tags">
-          <span class="tag">ReactJS</span><span class="tag">Next.js</span><span class="tag">MySQL</span>
+    <div class="eyebrow">04 — Projects</div>
+    <div class="proj-list">
+      <article class="proj reveal">
+        <div class="proj-num" aria-hidden="true">01</div>
+        <div>
+          <div class="chips"><span class="chip hot">Full-Stack · AI</span><span class="chip">ReactJS · Next.js</span><span class="chip">MySQL</span></div>
+          <h3>AI-Powered Interior Designing System</h3>
+          <p class="desc">Full-stack app for planning and visualizing room layouts.</p>
+          <ul><li>Developed a full-stack AI-powered interior design application for planning and visualizing room layouts</li><li>Built responsive and interactive user interfaces using ReactJS to improve user experience</li><li>Implemented Next.js for server-side rendering and enhanced application performance</li><li>Integrated MySQL for secure and efficient data storage and retrieval</li><li>Designed responsive layouts compatible with desktop and mobile devices</li></ul>
+          <div class="stats"><div class='stat'><b>Full-stack</b><small>Application</small></div><div class='stat'><b>SSR</b><small>Next.js rendering</small></div><div class='stat'><b>MySQL</b><small>Data storage</small></div></div>
+          <div class="proj-links">
+            <a class="mini hot" data-link="interiorDemo">▶ Demo ↗</a>
+            <a class="mini" data-link="interiorCode">GitHub ↗</a>
+          </div>
         </div>
-      </div>
-      <p class="desc">Full-stack app for planning and visualizing room layouts.</p>
-      <ul>
-        <li>Developed a full-stack AI-powered interior design application for planning and visualizing room layouts</li>
-        <li>Built responsive and interactive user interfaces using ReactJS to improve user experience</li>
-        <li>Implemented Next.js for server-side rendering and enhanced application performance</li>
-        <li>Integrated MySQL for secure and efficient data storage and retrieval</li>
-        <li>Designed responsive layouts compatible with desktop and mobile devices</li>
-      </ul>
-    </div>
-
-    <div class="proj">
-      <div class="proj-top">
-        <h3>Music Emotion Recognition using Machine Learning</h3>
-        <div class="proj-tags">
-          <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Librosa</span><span class="tag">Flask</span>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-num" aria-hidden="true">02</div>
+        <div>
+          <div class="chips"><span class="chip hot">Machine Learning</span><span class="chip">Python · TensorFlow</span><span class="chip">Librosa · Flask</span></div>
+          <h3>Music Emotion Recognition using Machine Learning</h3>
+          <p class="desc">ML application that classifies music into emotional categories.</p>
+          <ul><li>Developed a machine learning application to classify music into different emotional categories</li><li>Extracted audio features including MFCC, Chroma, Spectral Contrast, and Mel Spectrogram using Librosa</li><li>Trained and evaluated deep learning models for accurate music emotion classification</li><li>Developed a Flask backend to perform real-time emotion prediction</li><li>Built an intuitive interface for uploading audio files and displaying predicted emotions</li></ul>
+          <div class="stats"><div class='stat'><b>4</b><small>Audio feature types</small></div><div class='stat'><b>Real-time</b><small>Emotion prediction</small></div><div class='stat'><b>Flask</b><small>Backend</small></div></div>
+          <div class="proj-links">
+            <a class="mini hot" data-link="musicDemo">▶ Demo ↗</a>
+            <a class="mini" data-link="musicCode">GitHub ↗</a>
+          </div>
         </div>
-      </div>
-      <p class="desc">ML application that classifies music into emotional categories.</p>
-      <ul>
-        <li>Developed a machine learning application to classify music into different emotional categories</li>
-        <li>Extracted audio features including MFCC, Chroma, Spectral Contrast, and Mel Spectrogram using Librosa</li>
-        <li>Trained and evaluated deep learning models for accurate music emotion classification</li>
-        <li>Developed a Flask backend to perform real-time emotion prediction</li>
-        <li>Built an intuitive interface for uploading audio files and displaying predicted emotions</li>
-      </ul>
+      </article>
     </div>
   </section>
 
-  <section id="about">
-    <div class="eyebrow">About</div>
-    <h2 class="h">Me</h2>
-    <div class="h-sub">A little more about how I work</div>
+  <section id="stack">
+    <div class="eyebrow">05 — Techstack</div>
+    <div class="marquee"><ul class="track" id="track"><li><span class="mark">Jv</span>Java</li><li><span class="mark">Js</span>JavaScript</li><li><span class="mark">C</span>C</li><li><span class="mark">C+</span>C++</li><li><span class="mark">Rx</span>ReactJS</li><li><span class="mark">Nx</span>Next.js</li><li><span class="mark">H5</span>HTML5</li><li><span class="mark">C3</span>CSS3</li><li><span class="mark">Ap</span>REST APIs</li><li><span class="mark">My</span>MySQL</li><li><span class="mark">Mo</span>MongoDB</li><li><span class="mark">Gt</span>Git</li><li><span class="mark">Gh</span>GitHub</li><li><span class="mark">Vs</span>VS Code</li></ul></div>
+    <div class="cols"><div class='col reveal'><h3>&gt; Languages</h3><ul><li>Java</li><li>JavaScript</li><li>C</li><li>C++</li><li>Python</li></ul></div><div class='col reveal'><h3>&gt; Web</h3><ul><li>ReactJS</li><li>Next.js</li><li>HTML5</li><li>CSS3</li><li>Responsive Design</li><li>UI/UX Principles</li></ul></div><div class='col reveal'><h3>&gt; Backend &amp; Data</h3><ul><li>REST APIs</li><li>Flask</li><li>MySQL</li><li>MongoDB</li><li>TensorFlow</li><li>Librosa</li></ul></div><div class='col reveal'><h3>&gt; Core CS &amp; Tools</h3><ul><li>DSA</li><li>OOP</li><li>DBMS</li><li>Git · GitHub</li><li>VS Code</li></ul></div></div>
+  </section>
 
+  <section id="about">
+    <div class="eyebrow">06 — About</div>
     <div class="about-grid">
-      <div class="avatar">
-        <img id="pic" src="images/me-coder.png" alt="profile-pic">
-      </div>
-      <div>
-        <div class="about-name">Ashish Kumar</div>
-        <p class="about-tag">
-          I'm a motivated, detail-oriented software developer with a strong foundation in frontend and
-          full-stack web development. I enjoy building responsive applications and AI-powered projects
-          focused on clean code, usability, and performance — and I'm always looking to learn modern
-          technologies and solve real-world problems as part of a team.
-        </p>
-        <div class="about-skills">
-          <span class="pill"><i></i>Responsive Design</span>
-          <span class="pill"><i></i>UI/UX Principles</span>
-          <span class="pill"><i></i>Full-Stack Dev</span>
-          <span class="pill"><i></i>DSA</span>
-          <span class="pill"><i></i>OOP</span>
-          <span class="pill"><i></i>DBMS</span>
+      <div class="reveal">
+        <p class="statement">I'm a detail-oriented developer who builds <em>responsive applications</em> and <em>AI-powered projects</em>, focused on clean code, usability, and performance. I'm always looking to learn modern technologies and solve <em>real-world problems</em> as part of a team.</p>
+        <div class="open">
+          <small>Open for</small>
+          <div class="chips"><span class="chip hot">Frontend roles</span><span class="chip hot">Full-stack roles</span><span class="chip hot">Software developer roles</span></div>
         </div>
       </div>
+      <dl class="facts reveal">
+        <div class="now"><dt>● Currently</dt><dd>MCA student · IILM University<span>2025 — 2027</span></dd></div>
+        <div><dt>Education</dt><dd>BCA · IGNOU</dd></div>
+        <div><dt>Focus</dt><dd>Full-stack · Responsive UI · AI-powered apps</dd></div>
+        <div class="who"><img id="pic" src="images/me-coder.png" alt="Developer illustration"><dd>Ashish Kumar</dd></div>
+      </dl>
     </div>
   </section>
 
   <section id="contact">
-    <div class="contact-card">
-      <h2 class="h">Let's work together</h2>
-      <p>Open to frontend, full-stack, and software developer roles. Feel free to reach out by email or phone.</p>
-      <div class="hero-cta">
-        <a class="btn btn-solid" href="mailto:Akmonuk@gmail.com">Akmonuk@gmail.com</a>
-        <a class="btn btn-ghost" href="tel:+919717153238">+91 97171 53238</a>
+    <div class="eyebrow">07 — Contact</div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <h2 class="big">Let's work<br>together.</h2>
+        <p class="muted">Open to frontend, full-stack, and software developer roles. Drop a message and I'll get back to you.</p>
+        <dl class="contact-list">
+          <div><dt>Email</dt><dd><a href="mailto:Akmonuk@gmail.com">Akmonuk@gmail.com</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+919717153238">+91 97171 53238</a></dd></div>
+          <div data-row><dt>LinkedIn</dt><dd><a data-link="linkedin" data-hide data-text></a></dd></div>
+          <div data-row><dt>GitHub</dt><dd><a data-link="github" data-hide data-text></a></dd></div>
+        </dl>
       </div>
+      <form id="contactForm" class="reveal" novalidate>
+        <div class="row">
+          <label>Name *<input name="name" placeholder="Your name" autocomplete="name" required maxlength="80"><span class="err" aria-live="polite"></span></label>
+          <label>Email *<input name="email" type="email" placeholder="your@email.com" autocomplete="email" required maxlength="120"><span class="err" aria-live="polite"></span></label>
+        </div>
+        <label>Subject<input name="subject" placeholder="Job opportunity, collaboration, project…" maxlength="150"></label>
+        <label>Message *<textarea name="message" rows="6" placeholder="Tell me what you're working on…" required maxlength="1500"></textarea><span class="err" aria-live="polite"></span></label>
+        <button class="btn btn-solid" type="submit">➤ Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
     </div>
   </section>
-
 </main>
 
 <footer>
-  <div class="foot-wrap">
-    <div class="foot-col">
-      <h4>NAVIGATE</h4>
-      <a href="#top">Home</a>
-      <a href="#stack">Stack</a>
-      <a href="#experience">Education</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
+  <div class="wrap">
+    <h2 class="huge reveal">Let's build<br>something.</h2>
+    <a class="mail" href="mailto:Akmonuk@gmail.com">Akmonuk@gmail.com</a>
+    <div class="foot-row">
+      <nav><a data-link="linkedin" data-hide>LinkedIn</a><a data-link="github" data-hide>GitHub</a><a href="#contact">Contact</a><a href="resume.html">Resume</a></nav>
+      <div class="sign"><span class="mono-mark" aria-hidden="true">AK</span><small>© 2026 Ashish Kumar</small></div>
     </div>
-    <div class="foot-col">
-      <h4>CONNECT</h4>
-      <a href="mailto:Akmonuk@gmail.com">Akmonuk@gmail.com</a>
-      <a href="tel:+919717153238">+91 97171 53238</a>
-    </div>
-  </div>
-  <div class="foot-bottom">
-    <span>© 2026 Ashish Kumar</span>
-    <span>Frontend &amp; Full-Stack Developer</span>
   </div>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>

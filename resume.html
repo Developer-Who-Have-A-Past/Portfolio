@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Resume — Ashish Kumar</title>
+<meta name="description" content="Resume of Ashish Kumar, Frontend and Full-Stack Developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+<script>
+  /* Apply the saved theme before first paint (no flash). "js" enables the scroll-reveal styles. */
+  document.documentElement.classList.add('js');
+  try{ var t = localStorage.getItem('theme'); if(t) document.documentElement.setAttribute('data-theme', t); }catch(e){}
+</script>
+</head>
+<body class="resume-page">
+<header class="top">
+  <div class="navrow">
+    <a class="back" href="index.html">← Back to portfolio</a>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-resume" aria-controls="panel-resume" aria-selected="true">Resume</button>
+      <button type="button" role="tab" id="tab-llm" aria-controls="panel-llm" aria-selected="false" tabindex="-1">LLM.txt</button>
+    </div>
+  </div>
+</header>
+<main class="sheet">
+  <div id="panel-resume" role="tabpanel" aria-labelledby="tab-resume">
+    <h1>Ashish Kumar</h1>
+    <div class="r-contact"><a href="mailto:Akmonuk@gmail.com">Akmonuk@gmail.com</a><a href="tel:+919717153238">+91 97171 53238</a><a data-link="linkedin" data-hide>LinkedIn</a><a data-link="github" data-hide>GitHub</a></div>
+    <h2>Education</h2><div class='r-item'><div><h3>IILM University</h3><i>Master of Computer Applications</i></div><div class='r-meta'>2025 — 2027<br>CGPA 7.3 / 10</div></div><div class='r-item'><div><h3>Indira Gandhi National Open University (IGNOU)</h3><i>Bachelor of Computer Applications</i></div><div class='r-meta'>2025<br>CGPA 6.6 / 10</div></div>
+    <h2>Profile summary</h2>
+    <p>Motivated, detail-oriented software developer with a strong foundation in <b>frontend and full-stack web development</b>. Enjoys building <b>responsive applications</b> and <b>AI-powered projects</b> focused on clean code, usability, and performance.</p>
+    <h2>Skills</h2><div class='r-skill'><b>Languages:</b><span>Java, JavaScript, C, C++, Python</span></div><div class='r-skill'><b>Web:</b><span>ReactJS, Next.js, HTML5, CSS3, Responsive Design, UI/UX Principles</span></div><div class='r-skill'><b>Backend &amp; Data:</b><span>REST APIs, Flask, MySQL, MongoDB, TensorFlow, Librosa</span></div><div class='r-skill'><b>Core CS &amp; Tools:</b><span>DSA, OOP, DBMS, Git · GitHub, VS Code</span></div>
+    <h2>Projects</h2><div class='r-proj'><h3>AI-Powered Interior Designing System</h3><ul><li>Developed a full-stack AI-powered interior design application for planning and visualizing room layouts</li><li>Built responsive and interactive user interfaces using ReactJS to improve user experience</li><li>Implemented Next.js for server-side rendering and enhanced application performance</li><li>Integrated MySQL for secure and efficient data storage and retrieval</li><li>Designed responsive layouts compatible with desktop and mobile devices</li></ul></div><div class='r-proj'><h3>Music Emotion Recognition using Machine Learning</h3><ul><li>Developed a machine learning application to classify music into different emotional categories</li><li>Extracted audio features including MFCC, Chroma, Spectral Contrast, and Mel Spectrogram using Librosa</li><li>Trained and evaluated deep learning models for accurate music emotion classification</li><li>Developed a Flask backend to perform real-time emotion prediction</li><li>Built an intuitive interface for uploading audio files and displaying predicted emotions</li></ul></div>
+    <button class="btn btn-solid no-print" type="button" id="printBtn">Print / Save as PDF</button>
+  </div>
+  <div id="panel-llm" role="tabpanel" aria-labelledby="tab-llm" hidden>
+    <div class="llm-head">
+      <div><h2>LLM Context File</h2><small>Paste this into any AI assistant for context about Ashish · <a href="llm.txt">View raw ↗</a></small></div>
+      <button class="mini hot" type="button" id="copyBtn">⧉ Copy all</button>
+    </div>
+    <pre id="llmText" tabindex="0"># Ashish Kumar
+
+&gt; Frontend and Full-Stack Developer. MCA student at IILM University.
+
+## Identity
+Email: Akmonuk@gmail.com
+Phone: +91 97171 53238
+
+## Profile
+Motivated, detail-oriented software developer with a strong foundation in frontend and
+full-stack web development. Builds responsive applications and AI-powered projects.
+Open to frontend, full-stack and software developer roles.
+
+## Education
+- Master of Computer Applications, IILM University (2025 — 2027), CGPA 7.3 / 10
+- Bachelor of Computer Applications, Indira Gandhi National Open University (IGNOU) (2025), CGPA 6.6 / 10
+
+## Skills
+- Languages: Java, JavaScript, C, C++, Python
+- Web: ReactJS, Next.js, HTML5, CSS3, Responsive Design, UI/UX Principles
+- Backend &amp; Data: REST APIs, Flask, MySQL, MongoDB, TensorFlow, Librosa
+- Core CS &amp; Tools: DSA, OOP, DBMS, Git · GitHub, VS Code
+
+## Projects
+
+### AI-Powered Interior Designing System
+Full-stack app for planning and visualizing room layouts.
+- Developed a full-stack AI-powered interior design application for planning and visualizing room layouts
+- Built responsive and interactive user interfaces using ReactJS to improve user experience
+- Implemented Next.js for server-side rendering and enhanced application performance
+- Integrated MySQL for secure and efficient data storage and retrieval
+- Designed responsive layouts compatible with desktop and mobile devices
+
+### Music Emotion Recognition using Machine Learning
+ML application that classifies music into emotional categories.
+- Developed a machine learning application to classify music into different emotional categories
+- Extracted audio features including MFCC, Chroma, Spectral Contrast, and Mel Spectrogram using Librosa
+- Trained and evaluated deep learning models for accurate music emotion classification
+- Developed a Flask backend to perform real-time emotion prediction
+- Built an intuitive interface for uploading audio files and displaying predicted emotions
+</pre>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

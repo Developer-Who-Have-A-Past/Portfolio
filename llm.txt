@@ -1,0 +1,40 @@
+# Ashish Kumar
+
+> Frontend and Full-Stack Developer. MCA student at IILM University.
+
+## Identity
+Email: Akmonuk@gmail.com
+Phone: +91 97171 53238
+
+## Profile
+Motivated, detail-oriented software developer with a strong foundation in frontend and
+full-stack web development. Builds responsive applications and AI-powered projects.
+Open to frontend, full-stack and software developer roles.
+
+## Education
+- Master of Computer Applications, IILM University (2025 — 2027), CGPA 7.3 / 10
+- Bachelor of Computer Applications, Indira Gandhi National Open University (IGNOU) (2025), CGPA 6.6 / 10
+
+## Skills
+- Languages: Java, JavaScript, C, C++, Python
+- Web: ReactJS, Next.js, HTML5, CSS3, Responsive Design, UI/UX Principles
+- Backend & Data: REST APIs, Flask, MySQL, MongoDB, TensorFlow, Librosa
+- Core CS & Tools: DSA, OOP, DBMS, Git · GitHub, VS Code
+
+## Projects
+
+### AI-Powered Interior Designing System
+Full-stack app for planning and visualizing room layouts.
+- Developed a full-stack AI-powered interior design application for planning and visualizing room layouts
+- Built responsive and interactive user interfaces using ReactJS to improve user experience
+- Implemented Next.js for server-side rendering and enhanced application performance
+- Integrated MySQL for secure and efficient data storage and retrieval
+- Designed responsive layouts compatible with desktop and mobile devices
+
+### Music Emotion Recognition using Machine Learning
+ML application that classifies music into emotional categories.
+- Developed a machine learning application to classify music into different emotional categories
+- Extracted audio features including MFCC, Chroma, Spectral Contrast, and Mel Spectrogram using Librosa
+- Trained and evaluated deep learning models for accurate music emotion classification
+- Developed a Flask backend to perform real-time emotion prediction
+- Built an intuitive interface for uploading audio files and displaying predicted emotions
